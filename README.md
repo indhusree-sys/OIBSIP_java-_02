@@ -29,3 +29,4 @@ Counted and displayed the total number of attempts taken by the user.
 The Number Guessing Game runs successfully as a user-friendly console application.
 It accurately generates random numbers, accepts user input, provides real-time feedback, and tracks the number of attempts.
 This project demonstrates a strong understanding of loops, conditional statements, random number generation, and user input handling in Java, making it suitable for beginner-level programming tasks.
+
